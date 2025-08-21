@@ -1,0 +1,273 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+/* Navbar */
+.navbar {
+  background: linear-gradient(to right, #3b82f6, #6366f1);
+  color: white;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.nav-logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Links (Desktop) */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links li a:hover {
+  color: #facc15; /* Yellow hover */
+}
+
+/* Mobile Toggle Button */
+.nav-toggle {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: white;
+  display: none;
+  cursor: pointer;
+}
+
+/* Mobile Menu */
+.nav-mobile {
+  display: none;
+  flex-direction: column;
+  list-style: none;
+  padding: 10px 0;
+  background: #4f46e5;
+}
+
+.nav-mobile li {
+  padding: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-mobile li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .nav-toggle {
+    display: block;
+  }
+  .nav-mobile {
+    display: flex;
+  }
+}
+/* Background */
+body {
+  background: #FAFFD6; /* pale yellow */
+  font-family: "Inter", sans-serif;
+  color: #333;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(to right, #FFA1B3, #B0E1A2);
+  color: #333;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease-in;
+}
+
+.nav-links li a:hover {
+  color: #FFA1B3; /* hover pink */
+}
+
+.nav-toggle {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #333;
+  display: none;
+  cursor: pointer;
+}
+
+.nav-mobile {
+  display: none;
+  flex-direction: column;
+  list-style: none;
+  padding: 10px 0;
+  background: #CBF5AF;
+}
+
+.nav-mobile li {
+  padding: 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nav-mobile li a {
+  color: #333;
+  text-decoration: none;
+}
+
+/* Buttons */
+button {
+  background-color: #B0E1A2;
+  color: #333;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #FFA1B3;
+  color: white;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background: #B0E1A2;
+  color: #333;
+}
+
+thead th {
+  padding: 12px;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background: #FAFFD6;
+}
+
+tbody tr:hover {
+  background: #FFA1B3;
+  color: white;
+}
+
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  border: 2px solid #CBF5AF;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #FFA1B3;
+  box-shadow: 0 0 5px #FFA1B3;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .nav-toggle {
+    display: block;
+  }
+  .nav-mobile {
+    display: flex;
+  }
+}
+
